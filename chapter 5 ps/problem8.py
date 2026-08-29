@@ -1,0 +1,1 @@
+#nothing will happen both the input names will have same value or language
